@@ -1,1 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Themes Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
 
+    .theme {
+      width: 80%;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    /* Light Theme */
+    .light {
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    .light h2 {
+      color: #007acc;
+    }
+
+    /* Dark Theme */
+    .dark {
+      background-color: #222;
+      color: #eee;
+    }
+    .dark h2 {
+      color: #ffcc00;
+    }
+
+    /* Nature Theme */
+    .nature {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+    }
+    .nature h2 {
+      color: #1b5e20;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Color Theme Examples</h1>
+
+  <div class="theme light">
+    <h2>Light Theme</h2>
+    <p>This is the light theme. It uses soft background and dark text for readability.</p>
+  </div>
+
+  <div class="theme dark">
+    <h2>Dark Theme</h2>
+    <p>This is the dark theme. It uses a dark background with bright text for contrast.</p>
+  </div>
+
+  <div class="theme nature">
+    <h2>Nature Theme</h2>
+    <p>This is the nature theme. It uses green tones to represent freshness and calmness.</p>
+  </div>
+
+</body>
+</html>
